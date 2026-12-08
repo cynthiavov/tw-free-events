@@ -1,0 +1,11 @@
+{
+  "name": "tw-free-events-calendar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch-events.mjs",
+    "build": "node scripts/fetch-events.mjs",
+    "preview": "npx serve public"
+  }
+}

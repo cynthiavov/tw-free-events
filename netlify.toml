@@ -1,0 +1,14 @@
+[build]
+  command = "node scripts/fetch-events.mjs"
+  publish = "public"
+
+[[headers]]
+  for = "/data/events.json"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"

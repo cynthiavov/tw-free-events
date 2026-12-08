@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>週末去哪玩｜全台免費展覽與親子活動每日自動日曆</title>
+  <meta name="description" content="每日自動同步文化部官方公開資料，精選全台台北、新北、桃園、台中、台南、高雄免費展覽、親子活動、藝文講座與週末好去處，免註冊即時查詢。" />
+  <meta property="og:title" content="週末去哪玩｜全台免費展覽與親子活動日曆" />
+  <meta property="og:description" content="每日自動更新全台免費展覽與親子藝文活動，一鍵篩選本週末可去與鄰近縣市。" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <!--
+    未來通過 Google AdSense 審核後，將你的 AdSense script 貼在這裡即可開始賺取廣告費：
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+  -->
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-badge">每日自動同步文化部官方資料</div>
+      <h1>週末去哪玩？<br /><span>全台免費展覽與親子活動日曆</span></h1>
+      <p class="hero-sub">
+        不用到處爬文、不踩過期雷。每天清晨自動過濾已結束活動，一鍵找到本週末帶小孩或約會的免費好去處。
+      </p>
+      <div class="stats-bar" id="statsBar">
+        <div class="stat-item">
+          <span class="stat-num" id="statTotal">--</span>
+          <span class="stat-label">進行中與即將舉辦</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num accent" id="statFree">--</span>
+          <span class="stat-label">免費入場活動</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num warm" id="statWeekend">--</span>
+          <span class="stat-label">本週末可去</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num small" id="statUpdated">--</span>
+          <span class="stat-label">最後自動更新</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 廣告預留位 1：頂部橫幅 (通過 AdSense 後啟用) -->
+    <div class="ad-slot" aria-label="廣告預留區" data-ad-position="top-banner" hidden>
+      <span>Google AdSense 橫幅廣告預留位</span>
+    </div>
+
+    <!-- 篩選控制列 -->
+    <section class="filter-panel" aria-label="活動篩選器">
+      <div class="filter-row top-controls">
+        <div class="search-wrap">
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="搜尋關鍵字（例如：恐龍、繪本、故宮、市集、免費...）"
+            autocomplete="off"
+          />
+        </div>
+        <select id="citySelect" aria-label="選擇縣市">
+          <option value="ALL">全部縣市</option>
+        </select>
+      </div>
+
+      <div class="filter-row quick-cities" id="quickCities">
+        <button class="chip active" data-city="ALL">全台</button>
+        <button class="chip" data-city="台北市">台北市</button>
+        <button class="chip" data-city="新北市">新北市</button>
+        <button class="chip" data-city="桃園市">桃園市</button>
+        <button class="chip" data-city="台中市">台中市</button>
+        <button class="chip" data-city="台南市">台南市</button>
+        <button class="chip" data-city="高雄市">高雄市</button>
+      </div>
+
+      <div class="filter-row toggle-row">
+        <div class="category-tabs" id="categoryTabs">
+          <button class="tab active" data-category="ALL">全部類別</button>
+          <button class="tab" data-category="展覽">🖼️ 展覽</button>
+          <button class="tab" data-category="親子">🧸 親子</button>
+          <button class="tab" data-category="講座">🎤 講座</button>
+          <button class="tab" data-category="藝文綜合">🎪 藝文綜合</button>
+        </div>
+
+        <div class="quick-toggles">
+          <label class="switch-pill">
+            <input type="checkbox" id="freeOnlyToggle" checked />
+            <span>✨ 只看免費</span>
+          </label>
+          <label class="switch-pill">
+            <input type="checkbox" id="weekendOnlyToggle" />
+            <span>📅 本週末可去</span>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <div class="result-meta">
+      <p id="resultCount">載入最新活動資料中...</p>
+      <p id="weekendHint" class="weekend-hint"></p>
+    </div>
+
+    <!-- 活動卡片列表 -->
+    <section class="events-grid" id="eventsGrid" aria-live="polite"></section>
+
+    <div class="load-more-wrap">
+      <button id="loadMoreBtn" class="btn-secondary" hidden>顯示更多活動</button>
+    </div>
+  </main>
+
+  <!-- 詳情彈窗 -->
+  <div class="modal-backdrop" id="eventModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="關閉">✕</button>
+      <div class="modal-badges" id="modalBadges"></div>
+      <h2 id="modalTitle"></h2>
+      <ul class="modal-info-list" id="modalInfoList"></ul>
+      <div class="modal-desc" id="modalDesc"></div>
+      <div class="modal-actions" id="modalActions"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>資料來源：中華民國文化部 iCulture 開放資料平台（每日自動同步，活動詳情與臨時異動請以主辦單位官方公告為準）。</p>
+      <p class="footer-note">本網站為純公益與便民資訊彙整工具，無留言與會員系統。</p>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
