@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T22:32:07.883Z",
-  "updatedDateTaipei": "2027-01-01",
+  "updatedAt": "2027-01-01T22:30:37.330Z",
+  "updatedDateTaipei": "2027-01-02",
   "weekendRange": {
     "start": "2027-01-03",
     "end": "2027-01-04"
@@ -327,7 +327,7 @@
       "isFree": true,
       "price": "免費入場",
       "isThisWeekend": false,
-      "isOngoing": false,
+      "isOngoing": true,
       "organizer": "",
       "description": "▍講座簡介\n傳統瓷磚不只是建築裝飾，也承載著臺灣街道與日常生活的集體記憶。本講座以爿爿花的文化品牌實踐為軸線，分享團隊如何從畢業製作時期的田野觀察出發，記錄逐漸消失的傳統馬賽克磚與建築符號，並透過《爿爿花－臺灣傳統瓷磚圖鑑》的群眾募資，將文化紀錄轉化為大眾共同參與的行動。黎世堯也將談及從紀錄者走向生產者的實踐歷程，如何透過手工製磚工藝與材料研究，讓傳統圖樣進入當代生活與空間設計，並進一步思考在地文化符號面對國際設計與建築市場時的品牌定位與發展可能。",
       "url": ""
@@ -843,23 +843,6 @@
       "url": "https://www.opentix.life/program/2114976362824007681"
     },
     {
-      "id": "5b3dd544aaa378d7ca9a2e9a",
-      "title": "科博館《古代人說故事》南屯山仔腳遺址出土的鐵刀首亮相!",
-      "category": "展覽",
-      "city": "台中市",
-      "locationName": "人類文化廳二樓",
-      "address": "台中市40453 台中市北區館前路一號",
-      "startDate": "2027-01-01",
-      "endDate": "2028-12-31",
-      "isFree": false,
-      "price": "全票100元，半票70元。",
-      "isThisWeekend": true,
-      "isOngoing": true,
-      "organizer": "國立自然科學博物館",
-      "description": "想要了解東海岸舊石器時代八仙洞，新石器時代的卑南、麒麟文化及中部大坌坑、牛罵頭、大馬璘、營埔及番仔園文化嗎?科博館更新常設展區，推出《古代人說故事》，展覽內容生動活潑，並以動畫影像剪輯及多媒體互動方式呈現，除了認識歷史課本寫的考古學是什麼外，更能讓您親身體驗臺灣古代人的生活方式!\n\n 目前中部地區是臺灣考古學研究的重心之一，近二十年來考古工作者在各地獲得豐碩的挖掘成果，因此科博館決定依據最新考古發掘資料，更新該常設展區，除了展示臺中安和遺址發現栽種的稻米、母與子、戴鯊魚牙玉飾的青年及南屯山仔腳出土完整的鐵刀， 此外還有民間蒐藏家蔡坤玉先生提供一件澎湖海溝帶人工鋸痕的鹿角，結合張鈞翔博士澎湖原人的研究，證明19至45萬年前就有獵人到臺灣。歡迎民眾踴躍參觀!",
-      "url": "http://www.nmns.edu.tw/ch/visit/price.htm"
-    },
-    {
       "id": "68f2a6a926b324253c0da4fd",
       "title": "大英博物館鉅獻《埃及之王：法老》",
       "category": "展覽",
@@ -894,21 +877,21 @@
       "url": "https://www.opentix.life/program/2115274531652624385"
     },
     {
-      "id": "5cd25532aaa3f054c2cc6bad",
-      "title": "魔幻琺瑯/七宝烧體驗課程",
-      "category": "親子",
-      "city": "台南市",
-      "locationName": "藍晒圖文創園區",
-      "address": "台南市西門路一段６８９巷５９號",
+      "id": "5b3dd544aaa378d7ca9a2e9a",
+      "title": "科博館《古代人說故事》南屯山仔腳遺址出土的鐵刀首亮相!",
+      "category": "展覽",
+      "city": "台中市",
+      "locationName": "人類文化廳二樓",
+      "address": "台中市40453 台中市北區館前路一號",
       "startDate": "2027-01-02",
-      "endDate": "2029-12-30",
+      "endDate": "2028-12-31",
       "isFree": false,
-      "price": "1000↑",
+      "price": "全票100元，半票70元。",
       "isThisWeekend": true,
-      "isOngoing": false,
-      "organizer": "築好玩藝",
-      "description": "琺瑯工藝/Enamel Process\n\n琺瑯器即金屬胎琺瑯器，是一種集金屬製作與琺瑯釉料加工處理為一體的複合性工藝製品。它既具備金屬貴重、堅固的特點，又具備琺瑯釉料晶瑩、光滑及適用於裝飾的特點。\n\n依據金屬胎琺瑯器在金屬加工工藝和琺瑯釉料具體處理方法上的不同，一般可將金屬胎琺瑯器分為畫琺瑯器、掐絲琺瑯器，透明琺瑯器，錘胎琺瑯器，鏨胎琺瑯器等幾個品種。\n\n築好用〝玩藝〞來表達藝術的可親近性，所以用〝玩〞樂的創意態度來親近〝藝〞術，將人文藝術融入生活。\n邀請您加築好玩藝Line好友LINE ID：@dto7895b ～連結網址 https://line.me/R/ti/p/%40dto7895b 可用Line主動私訊築好聯絡相關事宜。\n\n 陶藝、金屬工藝、琺瑯工藝、羊毛氈手工藝、織染拼布工藝、複合媒材工藝、多媒體數位視覺藝術，台南好玩旅遊新選項 歡迎蒞臨台南旅人『3人』以上預約專班課程，及企業團體學校社團預約活動課程，可設計專屬主題課程，課程作品可依您需求設計。\n\n課程資訊→ \n https://www.facebook.com/pg/juhauwanyi/events/\n課程規劃以熟練工藝工法為目標，會有單日體驗跟期班課程設計！",
-      "url": "https://www.facebook.com/pg/juhauwanyi/events/"
+      "isOngoing": true,
+      "organizer": "國立自然科學博物館",
+      "description": "想要了解東海岸舊石器時代八仙洞，新石器時代的卑南、麒麟文化及中部大坌坑、牛罵頭、大馬璘、營埔及番仔園文化嗎?科博館更新常設展區，推出《古代人說故事》，展覽內容生動活潑，並以動畫影像剪輯及多媒體互動方式呈現，除了認識歷史課本寫的考古學是什麼外，更能讓您親身體驗臺灣古代人的生活方式!\n\n 目前中部地區是臺灣考古學研究的重心之一，近二十年來考古工作者在各地獲得豐碩的挖掘成果，因此科博館決定依據最新考古發掘資料，更新該常設展區，除了展示臺中安和遺址發現栽種的稻米、母與子、戴鯊魚牙玉飾的青年及南屯山仔腳出土完整的鐵刀， 此外還有民間蒐藏家蔡坤玉先生提供一件澎湖海溝帶人工鋸痕的鹿角，結合張鈞翔博士澎湖原人的研究，證明19至45萬年前就有獵人到臺灣。歡迎民眾踴躍參觀!",
+      "url": "http://www.nmns.edu.tw/ch/visit/price.htm"
     },
     {
       "id": "6b0eff6a26b3245efc7538e5",
@@ -922,27 +905,27 @@
       "isFree": false,
       "price": "依主辦單位公告",
       "isThisWeekend": true,
-      "isOngoing": false,
+      "isOngoing": true,
       "organizer": "",
       "description": "",
       "url": "https://www.opentix.life/program/2122593635530641409"
     },
     {
-      "id": "6afb38c726b3245efc7537ed",
-      "title": "2027寶寶互動劇場：《聲音長出來了》",
+      "id": "5cd25532aaa3f054c2cc6bad",
+      "title": "魔幻琺瑯/七宝烧體驗課程",
       "category": "親子",
-      "city": "屏東縣",
-      "locationName": "屏東演藝廳音樂廳",
-      "address": "屏東縣屏東市民生路4-17號",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-01",
+      "city": "台南市",
+      "locationName": "藍晒圖文創園區",
+      "address": "台南市西門路一段６８９巷５９號",
+      "startDate": "2027-01-03",
+      "endDate": "2029-12-30",
       "isFree": false,
-      "price": "依主辦單位公告",
-      "isThisWeekend": false,
-      "isOngoing": true,
-      "organizer": "",
-      "description": "",
-      "url": "https://www.opentix.life/program/2117856354799542273"
+      "price": "1000↑",
+      "isThisWeekend": true,
+      "isOngoing": false,
+      "organizer": "築好玩藝",
+      "description": "琺瑯工藝/Enamel Process\n\n琺瑯器即金屬胎琺瑯器，是一種集金屬製作與琺瑯釉料加工處理為一體的複合性工藝製品。它既具備金屬貴重、堅固的特點，又具備琺瑯釉料晶瑩、光滑及適用於裝飾的特點。\n\n依據金屬胎琺瑯器在金屬加工工藝和琺瑯釉料具體處理方法上的不同，一般可將金屬胎琺瑯器分為畫琺瑯器、掐絲琺瑯器，透明琺瑯器，錘胎琺瑯器，鏨胎琺瑯器等幾個品種。\n\n築好用〝玩藝〞來表達藝術的可親近性，所以用〝玩〞樂的創意態度來親近〝藝〞術，將人文藝術融入生活。\n邀請您加築好玩藝Line好友LINE ID：@dto7895b ～連結網址 https://line.me/R/ti/p/%40dto7895b 可用Line主動私訊築好聯絡相關事宜。\n\n 陶藝、金屬工藝、琺瑯工藝、羊毛氈手工藝、織染拼布工藝、複合媒材工藝、多媒體數位視覺藝術，台南好玩旅遊新選項 歡迎蒞臨台南旅人『3人』以上預約專班課程，及企業團體學校社團預約活動課程，可設計專屬主題課程，課程作品可依您需求設計。\n\n課程資訊→ \n https://www.facebook.com/pg/juhauwanyi/events/\n課程規劃以熟練工藝工法為目標，會有單日體驗跟期班課程設計！",
+      "url": "https://www.facebook.com/pg/juhauwanyi/events/"
     },
     {
       "id": "6a76106e26b32427d0604384",
@@ -1317,6 +1300,23 @@
       "organizer": "",
       "description": "",
       "url": "https://www.opentix.life/program/2107720856465080321"
+    },
+    {
+      "id": "6b372e1d26b3246558cc51e7",
+      "title": "2月高雄市電影館│長短腳電影院－哇！星空好美味",
+      "category": "親子",
+      "city": "高雄市",
+      "locationName": "內惟藝術中心 Reel one 1廳",
+      "address": "高雄市鼓山區馬卡道路329號",
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-27",
+      "isFree": false,
+      "price": "200",
+      "isThisWeekend": false,
+      "isOngoing": false,
+      "organizer": "",
+      "description": "",
+      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1KHCLLI"
     },
     {
       "id": "6b0867d326b3245efc7538a8",
